@@ -1,0 +1,22 @@
+# Java compiled
+bin/
+*.class
+
+# Keep the release jar, ignore intermediate ones
+*.jar
+!SmartRecommender.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

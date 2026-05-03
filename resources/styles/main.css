@@ -1,0 +1,90 @@
+/* Style global */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #141414;
+}
+
+/* Scrollbars */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: #1F1F1F;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #E50914;
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+}
+
+/* Buttons */
+.button {
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-opacity: 0.8;
+}
+
+/* Text Fields */
+.text-field {
+    -fx-text-fill: white;
+    -fx-background-color: #2A2A2A;
+    -fx-background-radius: 5px;
+    -fx-border-width: 0;
+}
+
+.text-field:focused {
+    -fx-border-color: #E50914;
+    -fx-border-width: 2px;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #2A2A2A;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #2A2A2A;
+    -fx-text-fill: white;
+}
+
+/* Slider */
+.slider .track {
+    -fx-background-color: #2A2A2A;
+}
+
+.slider .thumb {
+    -fx-background-color: #E50914;
+}
+
+/* Charts */
+.chart {
+    -fx-background-color: transparent;
+}
+
+.chart-legend {
+    -fx-background-color: #1F1F1F;
+    -fx-text-fill: white;
+}
+
+.chart-plot-background {
+    -fx-background-color: #2A2A2A;
+}
+
+.axis {
+    -fx-tick-label-fill: white;
+}
+
+.axis-label {
+    -fx-text-fill: white;
+}

@@ -1,0 +1,177 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                     📦 SMARTRECOMMENDER - STRUCTURE                       ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+SmartRecommender/
+│
+├── 📄 INDEX.md                          ← COMMENCE PAR LÀ !
+├── 📄 README.md                         ← Documentation complète
+├── 📄 GUIDE_PRESENTATION.md             ← Guide pour la soutenance ⭐
+├── 📄 TROUBLESHOOTING.md                ← Solutions aux problèmes
+├── 📄 STRUCTURE.txt                     ← Ce fichier
+│
+├── 🔧 Scripts d'Exécution
+│   ├── build.sh                         ← Compilation Linux/Mac
+│   ├── build.bat                        ← Compilation Windows
+│   ├── run.sh                           ← Lancement Linux/Mac
+│   ├── run.bat                          ← Lancement Windows
+│   └── MANIFEST.MF                      ← Manifeste JAR
+│
+├── 💻 src/                              ← CODE SOURCE
+│   │
+│   ├── main/
+│   │   └── Main.java                    ← Point d'entrée (300 lignes)
+│   │
+│   ├── models/                          ← MODÈLES DE DONNÉES
+│   │   ├── Movie.java                   ← Film (150 lignes)
+│   │   ├── User.java                    ← Utilisateur (120 lignes)
+│   │   └── Rating.java                  ← Évaluation (80 lignes)
+│   │
+│   ├── controllers/                     ← LOGIQUE MÉTIER
+│   │   ├── MovieController.java         ← Gestion films (120 lignes)
+│   │   └── UserController.java          ← Gestion users (80 lignes)
+│   │
+│   ├── views/                           ← INTERFACE GRAPHIQUE
+│   │   ├── MainView.java                ← Vue principale (250 lignes)
+│   │   ├── HomeView.java                ← Accueil (270 lignes)
+│   │   ├── BrowseView.java              ← Parcourir (250 lignes)
+│   │   ├── RecommendationsView.java     ← Recommandations (280 lignes)
+│   │   ├── StatisticsView.java          ← Stats + Graphiques (330 lignes)
+│   │   └── MovieDetailsView.java        ← Détails + Noter (350 lignes)
+│   │
+│   └── utils/                           ← UTILITAIRES
+│       ├── DatabaseManager.java         ← Gestion SQLite (450 lignes)
+│       ├── DataSeeder.java              ← Données démo (280 lignes)
+│       └── RecommendationEngine.java    ← ML ALGORITHMS ⭐ (270 lignes)
+│
+├── 🎨 resources/                        ← RESSOURCES
+│   └── styles/
+│       └── main.css                     ← Styles interface (90 lignes)
+│
+├── 📂 data/                             ← BASE DE DONNÉES
+│   └── smartrecommender.db              ← SQLite (créé au 1er lancement)
+│
+├── 📚 lib/                              ← BIBLIOTHÈQUES
+│   └── sqlite-jdbc-3.46.0.0.jar         ← Driver SQLite (à télécharger)
+│
+└── 📦 bin/                              ← FICHIERS COMPILÉS
+    └── (créé lors du build)
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                        🎯 FICHIERS IMPORTANTS                             ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+⭐ PRIORITÉ 1 - LIS EN PREMIER :
+   └─ INDEX.md                   → Vue d'ensemble complète
+   └─ GUIDE_PRESENTATION.md      → Scénario de démonstration détaillé
+
+⭐ PRIORITÉ 2 - COMPRENDRE LE CODE :
+   └─ src/utils/RecommendationEngine.java    → Algorithmes ML
+   └─ src/utils/DatabaseManager.java         → Gestion BDD
+   └─ src/views/MainView.java                → Architecture UI
+
+⭐ PRIORITÉ 3 - TECHNIQUE :
+   └─ README.md                  → Documentation complète
+   └─ TROUBLESHOOTING.md         → Solutions aux problèmes
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                     🚀 QUICK START - 3 ÉTAPES                            ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+1️⃣  LIRE
+    └─ Ouvre et lis INDEX.md
+    └─ Puis GUIDE_PRESENTATION.md
+
+2️⃣  COMPILER
+    Windows:  double-clic sur build.bat
+    Linux:    ./build.sh
+
+3️⃣  LANCER
+    Windows:  double-clic sur run.bat
+    Linux:    ./run.sh
+    Direct:   java -jar SmartRecommender.jar
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                   📊 STATISTIQUES DU PROJET                              ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+Total Lignes de Code:    ~2800+ lignes
+Fichiers Java:           15 fichiers
+Fichiers Documentation:  5 fichiers
+Scripts Build/Run:       4 fichiers
+
+Détail par Package:
+   models/       →  350 lignes (3 classes)
+   controllers/  →  200 lignes (2 classes)
+   views/        → 1730 lignes (6 classes)
+   utils/        → 1000 lignes (3 classes)
+   main/         →  100 lignes (1 classe)
+
+Technologies Utilisées:
+   ✓ Java 17+
+   ✓ JavaFX (Interface graphique)
+   ✓ SQLite (Base de données)
+   ✓ Algorithmes ML (Collaborative Filtering, Content-Based, Hybrid)
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                    🎓 POUR LA SOUTENANCE                                 ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+📖 Documents à Maîtriser:
+   1. GUIDE_PRESENTATION.md    (Plan détaillé + timing)
+   2. README.md                (Aspects techniques)
+   3. Ce fichier               (Vue d'ensemble)
+
+🎯 Points Clés à Préparer:
+   ✓ Architecture MVC
+   ✓ Algorithmes de ML (formules)
+   ✓ Démo fluide (7 minutes)
+   ✓ Réponses aux questions
+
+💡 Tips:
+   → Teste l'app 3-4 fois avant
+   → Prépare un backup (screenshots)
+   → Sois confiant et souriant
+   → Gère les imprévus calmement
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                     🏆 FONCTIONNALITÉS                                   ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+Recommandations ML:
+   ⭐ Collaborative Filtering (similarité cosinus)
+   ⭐ Content-Based Filtering (analyse de contenu)
+   ⭐ Hybrid Approach (meilleur des deux)
+
+Interface Utilisateur:
+   🏠 Page d'accueil avec stats
+   🎥 Parcourir + recherche + filtres
+   ⭐ 3 types de recommandations
+   📊 Graphiques et statistiques
+   🎬 Détails de film + notation
+
+Gestion des Données:
+   💾 SQLite local (portable)
+   👥 Multi-utilisateurs
+   📝 Système de notation (0-5 étoiles)
+   🔄 Calculs en temps réel
+
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                  ✨ BON COURAGE POUR TA PRÉSENTATION ! ✨                ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+Tu as créé un projet impressionnant ! 🚀
+Sois fier de ton travail ! 💪
+
+Questions? → Consulte les fichiers .md
+Problèmes? → TROUBLESHOOTING.md
+Demo? → GUIDE_PRESENTATION.md
+
+                     Tu vas assurer ! 🎓🏆
+
